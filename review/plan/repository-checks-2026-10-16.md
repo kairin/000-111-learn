@@ -17,7 +17,7 @@ They made no network requests or hosted service calls.
 | Check | Command | Result |
 |---|---|---|
 | Repository prose | `bash scripts/check-ste-docs.sh` | Exit 1. Three files exceed 2.5 findings per 100 words. |
-| Shared baseline | `python3 /home/kkk/Apps/000-0-ai/local-bin/check-projects.py /home/kkk/Apps/000-111-learn --json` | Exit 1. One Ruff finding and one incomplete compiler-check notice. |
+| Shared baseline | `python3 ~/Apps/000-0-ai/local-bin/check-projects.py ~/Apps/000-111-learn --json` | Exit 1. One Ruff finding and one incomplete compiler-check notice. |
 | Detailed prose diagnosis | `python3 .agents/skills/ste-writing/ste-lint.py --json --fail-over 2.5 .agents/skills/ste-writing/SKILL.md CLAUDE.md GEMINI.md` | Exit 1. Confirms the three prose scores and their categories. |
 | Tracked language inventory | `git ls-files '*.rs' '*.ts' '*.tsx' '*.jsx' '*Cargo.toml' '*tsconfig*'` | Five TypeScript source files and one TypeScript configuration. No Rust or JSX source files. |
 | Node availability | `node --version` | `v24.22.0`, which meets the declared Node requirement. |
