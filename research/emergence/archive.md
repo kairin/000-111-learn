@@ -18,6 +18,8 @@ The recovered ZIP files are not in this repository. Their SHA-256 values identif
 | react-girih-tile-designer.zip | `500a12d1c09c4889e556d5af44aff7820cccf2d5ecad2e0ae2908b40e142a7c2` |
 | quasicrystals-&-quantum-insights-compendium.zip | `1fb6f2db2d273905a816627939354e65d73ce9525039b83e89a4715bb86033b6` |
 
+The compendium source contains placeholder article URLs that need verification and replacement before reuse.
+
 Other context includes the owner's Gemini exports about Persian mathematics, website organization, material visualization and persistence. The public notebook summarizes only the relevant research questions. It does not reproduce earlier private conversations.
 
 The December 27, 2026 discussion record uses AI assistance. The owner is responsible for review and approval. The record makes no claim of priority, novelty or peer review.
@@ -33,11 +35,17 @@ These links identify starting points. They do not imply that the owner read each
 - [Winawer et al., Russian blues reveal effects of language on color discrimination (2007)](https://pmc.ncbi.nlm.nih.gov/articles/PMC1876524/).
 - [Structural coloration review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8505553/).
 - [Rotating rigid units](https://pmc.ncbi.nlm.nih.gov/articles/PMC7308878/).
+- [IUPAC Gold Book: interpenetrating polymer network](https://goldbook.iupac.org/terms/view/I03117).
+- [Candia Carnevali et al., Mutable Collagenous Tissue (2024)](https://doi.org/10.3390/md22010037).
+- [Miserez et al., Squid beak mechanical gradient (2008)](https://pubmed.ncbi.nlm.nih.gov/18369144/).
+- [Tan et al., Protein coacervates in squid beak (2015)](https://pubmed.ncbi.nlm.nih.gov/26053298/).
+- [Harrington and Waite, Mussel byssus mechanical yield and repair (2009)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2692767/).
 - [Inverse design and latent representations](https://doi.org/10.1016/j.ijmecsci.2025.110875). This paper surfaced during the discussion.
 
 ### Biology and fabrication
 
 - [Flagellar motor review](https://pmc.ncbi.nlm.nih.gov/articles/PMC11163846/).
+- [Shikuma et al., Marine tubeworm metamorphosis via phage-tail-like structures (2014)](https://doi.org/10.1126/science.1246794).
 - [Arc protein review](https://pubmed.ncbi.nlm.nih.gov/33485691/).
 - [Arc study](https://pubmed.ncbi.nlm.nih.gov/29328916/).
 - [Syncytin review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8280254/).
@@ -50,11 +58,19 @@ These links identify starting points. They do not imply that the owner read each
 ### Computation
 
 - [Geometric deep learning](https://arxiv.org/abs/2104.13478).
+- [e3nn documentation](https://docs.e3nn.org/).
 - [Latent diffusion models](https://arxiv.org/abs/2112.10752).
 - [FlashAttention](https://arxiv.org/abs/2205.14135).
 - [SageAttention](https://arxiv.org/abs/2410.02367).
 - [TurboQuant](https://arxiv.org/abs/2504.19874).
 - [RoFormer and rotary position embedding](https://arxiv.org/abs/2104.09864).
+- [Higher-Dimensional Rotary Position Embedding (HD-RoPE)](https://arxiv.org/abs/2608.29715).
+
+### Simulation tools
+
+- [HOOMD-blue documentation](https://hoomd-blue.readthedocs.io/).
+- [Meep documentation](https://meep.readthedocs.io/).
+- [FEniCSx documentation](https://docs.fenicsproject.org/).
 
 ### Inspiration
 
