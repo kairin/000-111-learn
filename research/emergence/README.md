@@ -18,6 +18,19 @@ The owner explores how simple parts and local rules produce useful structures. T
 
 Keep the question separate from the evidence. Record what a model predicts and what a test measures. Mark ideas as questions until the evidence supports them.
 
-The owner studied mathematics at O level and marine engineering at Singapore Polytechnic. The notebook starts with familiar examples, not advanced prerequisites. AI assists with explanations, references and code. The owner reviews the record and the results.
+The notebook starts from everyday geometry and structural examples, not advanced prerequisites. AI assists with explanations, references and code. The owner reviews the record and the results.
 
 A link to a paper does not mean that the owner read the paper in full. New experiments remain proposals until someone runs them and records the results.
+
+## Knowledge labels
+
+Use these labels to keep questions separate from evidence.
+
+| Label | Meaning |
+|---|---|
+| Established | Supported by verified scientific evidence or standard mathematics |
+| Observation | Direct pattern noted in a prototype, example or source |
+| Hypothesis | Proposed explanation that a test can check or refute |
+| Speculation | Possibility without sufficient evidence yet |
+| Open question | Problem without a confirmed answer |
+| Disproved | Idea contradicted by test results or evidence |
