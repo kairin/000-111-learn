@@ -48,6 +48,13 @@ add(path.join(LEARN, 'start-here.md'), 'start-here', { label: 'Start here: you c
 add(path.join(LEARN, 'a-side.md'), 'a', { label: 'A side overview', side: 'a' });
 add(path.join(LEARN, 'b-side.md'), 'b', { label: 'B side overview', side: 'b' });
 
+// Open learning notebook. Source files stay outside the generated site.
+const EMERGENCE = path.join(REPO, 'research/emergence');
+for (const f of listFiles(EMERGENCE, '.md')) {
+	const name = path.basename(f, '.md');
+	add(f, name === 'README' ? 'emergence' : `emergence/${slugify(name)}`);
+}
+
 add(path.join(REVIEW, 'README.md'), 'process', { label: 'Process' });
 add(path.join(REVIEW, 'plan/PLAN.md'), 'plan', { order: 1, label: 'Plan' });
 add(path.join(REVIEW, 'plan/DECISIONS.md'), 'plan/decisions', { order: 2, label: 'Decisions' });
