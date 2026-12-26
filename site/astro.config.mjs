@@ -84,6 +84,19 @@ export default defineConfig({
 						{ label: 'Test 4b: the counter without DAA', link: '/game/test4b/' },
 					],
 				},
+				{
+					label: 'Open learning notebook',
+					items: [
+						{ slug: 'emergence' },
+						{ slug: 'emergence/discussion' },
+						{ slug: 'emergence/geometry' },
+						{ slug: 'emergence/materials' },
+						{ slug: 'emergence/biology' },
+						{ slug: 'emergence/computation' },
+						{ slug: 'emergence/experiments' },
+						{ slug: 'emergence/archive' },
+					],
+				},
 				{ label: 'Plan and decisions', items: [{ autogenerate: { directory: 'plan' } }] },
 				{
 					label: 'Background research',

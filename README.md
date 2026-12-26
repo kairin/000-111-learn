@@ -26,6 +26,10 @@ the **learn** tab.
 | **000-111-learn** | 111 | Write very small, fast programs that run close to the hardware | [000-111-learn](https://github.com/kairin/000-111-learn) |
 <!-- key-information:end -->
 
+## Open learning notebook
+
+[Learn how structures emerge](research/emergence/README.md). This separate notebook records questions about geometry, materials, biology and computation. It includes proposed experiments and a plan to archive reviewed versions.
+
 This project learns two computer languages as real languages, with words, grammar and sentences:
 
 - **A side: Assembly.** The first language of the machine.
